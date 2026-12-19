@@ -3,8 +3,8 @@
 AI駆動開発における「ハーネス」関連の公開情報を、1情報1ファイルで整理した知識ベースです。
 ハーネス／ハーネスエンジニアリング／仕様駆動開発／テスト駆動開発／ループエンジニアリング／自己改善ループ／ガードレール／コードレビュー／CI・CD／GitHub Actions／AI Slop／認知負荷／Hooks／日本語の可読性などを対象に、継続収集中です。
 
-- 収録数: **200件**（リポジトリ 93件 / 別枠 107件）
-- 最終更新: 2026-12-18
+- 収録数: **205件**（リポジトリ 94件 / 別枠 111件）
+- 最終更新: 2026-12-19
 - 形式: 1エントリ = 1 Markdownファイル（frontmatter にタイトル・URL・カテゴリ・タグ・追加日）
 - 要約は原文の転載ではなく独自に作成したものです。各エントリから元情報へリンクしています。
 
@@ -12,10 +12,10 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 | カテゴリ | 件数 |
 | --- | ---: |
-| 概念・基礎 | 55 |
+| 概念・基礎 | 59 |
 | 実践・構築 | 35 |
 | スキル・プレイブック | 35 |
-| 検証・ガードレール | 40 |
+| 検証・ガードレール | 41 |
 | ループ・自律実行 | 18 |
 | ツール・製品 | 17 |
 
@@ -84,10 +84,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [affaan-m/ECC（旧 everything-claude-code）— エージェントハーネスのOSを自称する最大級ライブラリ](repositories/skills/affaan-m-everything-claude-code.md) | [リンク](https://github.com/affaan-m/everything-claude-code) | 2026-11-25 |
 | [Superpowers（obra）— スキルで組み立てるエージェント開発方法論](repositories/skills/obra-superpowers.md) | [リンク](https://github.com/obra/superpowers) | 2026-11-25 |
 
-### 検証・ガードレール（23件）
+### 検証・ガードレール（24件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [WellDunDun/reins — トレースから学ぶ証拠駆動ハーネス検査CLI](repositories/guardrails/welldundun-reins.md) | [リンク](https://github.com/WellDunDun/reins) | 2026-12-19 |
 | [flamehaven01/AI-SLOP-Detector — 「警告が消えた＝直った」を証明で切り分ける決定論的AI Slop検出器](repositories/guardrails/flamehaven01-ai-slop-detector.md) | [リンク](https://github.com/flamehaven01/AI-SLOP-Detector) | 2026-12-18 |
 | [tillmeier/claude-code-guardrails — 実害から作った事故由来ガードレールhooksと納品ループ](repositories/guardrails/tillmeier-claude-code-guardrails.md) | [リンク](https://github.com/tillmeier/claude-code-guardrails) | 2026-12-17 |
 | [alfredosdpiii/loki — LLMを使わない決定論的な書き込み時AI Slop防止ガードレール](repositories/guardrails/alfredosdpiii-loki.md) | [リンク](https://github.com/alfredosdpiii/loki) | 2026-12-17 |
@@ -152,10 +153,14 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 ## 概念・サービス・実践事例（別枠）
 
-### 概念・基礎（46件）
+### 概念・基礎（50件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [【概念】ハーネスエンジニアリングとは？Claude Code・Codexの設定5つ｜バイテックBLOG](non-repo/concepts/bytech-blog-harness-engineering.md) | [リンク](https://bytech.jp/blog/harness-engineering/) | 2026-12-19 |
+| [CodexのAGENTS.mdとは？置き場所と書き方のコツ4選・作り方3ステップ｜ロールジャム](non-repo/concepts/roll-jam-blog-codex-agents-md.md) | [リンク](https://roll-jam.co.jp/blog/codex-agents-md/) | 2026-12-19 |
+| [Codex harness: AGENTS.md, skills, hooks and sandbox · Planisphere](non-repo/concepts/planisphere-harnesses-codex.md) | [リンク](https://www.planisphere.ooo/harnesses/codex) | 2026-12-19 |
+| [AI数学の始め方 ｜ 伊敷喜斗](non-repo/concepts/yoshito-ishiki-math-ai-math-getting-started-html.md) | [リンク](https://yoshito-ishiki-math.github.io/ai-math-getting-started.html) | 2026-12-19 |
 | [Harness engineering: everything around the model](non-repo/concepts/runkiri-posts-harness-engineering.md) | [リンク](https://runkiri.com/blog/posts/harness-engineering/) | 2026-12-18 |
 | [Claude Codeのハーネスとは？5つのファイルで、毎回同じ手順で作業を任せる方法 ｜ moreo note](non-repo/concepts/moreoweb-claude-code-harness.md) | [リンク](https://moreoweb.com/claude-code-harness/) | 2026-12-17 |
 | [Harness Engineering: What an AI Agent Harness Is](non-repo/concepts/www-harness-engineering.md) | [リンク](https://www.systemdesign.academy/harness-engineering) | 2026-12-17 |
