@@ -3,8 +3,8 @@
 AI駆動開発における「ハーネス」関連の公開情報を、1情報1ファイルで整理した知識ベースです。
 ハーネス／ハーネスエンジニアリング／仕様駆動開発／テスト駆動開発／ループエンジニアリング／自己改善ループ／ガードレール／コードレビュー／CI・CD／GitHub Actions／AI Slop／認知負荷／Hooks／日本語の可読性などを対象に、継続収集中です。
 
-- 収録数: **205件**（リポジトリ 94件 / 別枠 111件）
-- 最終更新: 2026-12-19
+- 収録数: **212件**（リポジトリ 98件 / 別枠 114件）
+- 最終更新: 2026-12-20
 - 形式: 1エントリ = 1 Markdownファイル（frontmatter にタイトル・URL・カテゴリ・タグ・追加日）
 - 要約は原文の転載ではなく独自に作成したものです。各エントリから元情報へリンクしています。
 
@@ -12,12 +12,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 | カテゴリ | 件数 |
 | --- | ---: |
-| 概念・基礎 | 59 |
+| 概念・基礎 | 60 |
 | 実践・構築 | 35 |
-| スキル・プレイブック | 35 |
-| 検証・ガードレール | 41 |
+| スキル・プレイブック | 38 |
+| 検証・ガードレール | 43 |
 | ループ・自律実行 | 18 |
-| ツール・製品 | 17 |
+| ツール・製品 | 18 |
 
 ## 構成
 
@@ -57,10 +57,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [github/spec-kit — GitHub公式の仕様駆動開発（SDD）ツールキット](repositories/practice/github-spec-kit.md) | [リンク](https://github.com/github/spec-kit) | 2026-11-25 |
 | [Fission-AI/OpenSpec — 変更フォルダ単位の軽量SDD。「硬直より流動的」](repositories/practice/fission-ai-openspec.md) | [リンク](https://github.com/Fission-AI/OpenSpec) | 2026-11-25 |
 
-### スキル・プレイブック（22件）
+### スキル・プレイブック（23件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [heydamir/unslop — AI生成UIのSlopを検出して直すスキル](repositories/skills/heydamir-unslop.md) | [リンク](https://github.com/heydamir/unslop) | 2026-12-20 |
 | [bamboo-nova/meiseki — AIが書いた日本語を「明晰さ」だけに振って削る明晰化スキル](repositories/skills/bamboo-nova-meiseki.md) | [リンク](https://github.com/bamboo-nova/meiseki) | 2026-12-18 |
 | [revfactory/harness — ドメイン記述からエージェントチームとスキルを生成するメタスキル工場](repositories/skills/revfactory-harness.md) | [リンク](https://github.com/revfactory/harness) | 2026-12-16 |
 | [DenisSergeevitch/agents-best-practices — プロバイダ中立のハーネス設計・監査スキル](repositories/skills/denissergeevitch-agents-best-practices.md) | [リンク](https://github.com/DenisSergeevitch/agents-best-practices) | 2026-12-13 |
@@ -84,10 +85,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [affaan-m/ECC（旧 everything-claude-code）— エージェントハーネスのOSを自称する最大級ライブラリ](repositories/skills/affaan-m-everything-claude-code.md) | [リンク](https://github.com/affaan-m/everything-claude-code) | 2026-11-25 |
 | [Superpowers（obra）— スキルで組み立てるエージェント開発方法論](repositories/skills/obra-superpowers.md) | [リンク](https://github.com/obra/superpowers) | 2026-11-25 |
 
-### 検証・ガードレール（24件）
+### 検証・ガードレール（26件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [pawelkiszczak/ai-skills — ハーネスの過剰な制約を監査するunhobble-harnessスキル集](repositories/guardrails/pawelkiszczak-ai-skills.md) | [リンク](https://github.com/pawelkiszczak/ai-skills) | 2026-12-20 |
+| [backnotprop/plannotator — 計画と差分への注釈をエージェントへ返すレビュー面](repositories/guardrails/backnotprop-plannotator.md) | [リンク](https://github.com/backnotprop/plannotator) | 2026-12-20 |
 | [WellDunDun/reins — トレースから学ぶ証拠駆動ハーネス検査CLI](repositories/guardrails/welldundun-reins.md) | [リンク](https://github.com/WellDunDun/reins) | 2026-12-19 |
 | [flamehaven01/AI-SLOP-Detector — 「警告が消えた＝直った」を証明で切り分ける決定論的AI Slop検出器](repositories/guardrails/flamehaven01-ai-slop-detector.md) | [リンク](https://github.com/flamehaven01/AI-SLOP-Detector) | 2026-12-18 |
 | [tillmeier/claude-code-guardrails — 実害から作った事故由来ガードレールhooksと納品ループ](repositories/guardrails/tillmeier-claude-code-guardrails.md) | [リンク](https://github.com/tillmeier/claude-code-guardrails) | 2026-12-17 |
@@ -131,10 +134,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [Yeachan-Heo/oh-my-claudecode — チーム前提のマルチエージェント編成レイヤー](repositories/loops/yeachan-heo-oh-my-claudecode.md) | [リンク](https://github.com/Yeachan-Heo/oh-my-claudecode) | 2026-11-25 |
 | [open-gsd/gsd-core — コンテキスト劣化に抗うフェーズループ型SDD（旧 GSD）](repositories/loops/open-gsd-gsd-core.md) | [リンク](https://github.com/open-gsd/gsd-core) | 2026-11-25 |
 
-### ツール・製品（15件）
+### ツール・製品（16件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [Graphify-Labs/graphify — コードベースを知識グラフ化するエージェント向けスキル](repositories/tools/graphify-labs-graphify.md) | [リンク](https://github.com/Graphify-Labs/graphify) | 2026-12-20 |
 | [SakanaAI/SakanaCode — ハーネス自体をオープンにしたSakana AI公式コーディングエージェント](repositories/tools/sakanaai-sakanacode.md) | [リンク](https://github.com/SakanaAI/SakanaCode) | 2026-12-18 |
 | [withastro/flue — Astroチーム製、プログラム可能なTypeScriptエージェントハーネス基盤](repositories/tools/withastro-flue.md) | [リンク](https://github.com/withastro/flue) | 2026-12-15 |
 | [karamage/cc-harness-studio — ハーネスを設計・配線・模擬・検証する統合スタジオ](repositories/tools/karamage-cc-harness-studio.md) | [リンク](https://github.com/karamage/cc-harness-studio) | 2026-12-14 |
@@ -153,10 +157,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 ## 概念・サービス・実践事例（別枠）
 
-### 概念・基礎（50件）
+### 概念・基礎（51件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [What Is an Agent Harness? Harness Engineering Explained ｜ AcruxCore](non-repo/concepts/acruxcore-com-blog-agent-harness.md) | [リンク](https://acruxcore.com/blog/agent-harness) | 2026-12-20 |
 | [【概念】ハーネスエンジニアリングとは？Claude Code・Codexの設定5つ｜バイテックBLOG](non-repo/concepts/bytech-blog-harness-engineering.md) | [リンク](https://bytech.jp/blog/harness-engineering/) | 2026-12-19 |
 | [CodexのAGENTS.mdとは？置き場所と書き方のコツ4選・作り方3ステップ｜ロールジャム](non-repo/concepts/roll-jam-blog-codex-agents-md.md) | [リンク](https://roll-jam.co.jp/blog/codex-agents-md/) | 2026-12-19 |
 | [Codex harness: AGENTS.md, skills, hooks and sandbox · Planisphere](non-repo/concepts/planisphere-harnesses-codex.md) | [リンク](https://www.planisphere.ooo/harnesses/codex) | 2026-12-19 |
@@ -237,10 +242,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [【別枠・実践事例】スクラムからAI-DLCへ — AI駆動で開発プロセス自体を作り替えた実践（Zenn）](non-repo/practice/zenn-articles-1481cd7cbb87f7.md) | [リンク](https://zenn.dev/yydevelop/articles/1481cd7cbb87f7) | 2026-11-25 |
 | [【実践事例・公開リポジトリなし】自分の代わりに動くAgentへ。Claude CodeとCodexで作る自律改善ハーネス](non-repo/practice/zenn-articles-9562962cc181a1.md) | [リンク](https://zenn.dev/nttdata_tech/articles/9562962cc181a1) | 2026-11-25 |
 
-### スキル・プレイブック（13件）
+### スキル・プレイブック（15件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [harness ｜ Skills Marketplace · LobeHub](non-repo/skills/lobehub-com-skills-openclaw-skills-harness.md) | [リンク](https://lobehub.com/skills/openclaw-skills-harness) | 2026-12-20 |
+| [agents-md — free skill — Foxera Group](non-repo/skills/www-foxeragroup-uk-skills-codex-only-skills-agents-md.md) | [リンク](https://www.foxeragroup.uk/skills/codex-only-skills/agents-md/) | 2026-12-20 |
 | [plugins/pstack/README.md at f721e2e75332b198f66655db96d7c6446fc36a0e](non-repo/skills/git-pstack-readme-md-197.md) | [リンク](https://git.tla.so/erickim/plugins/src/commit/f721e2e75332b198f66655db96d7c6446fc36a0e/pstack/README.md) | 2026-12-18 |
 | [harness ｜ Skills Marketplace · LobeHub](non-repo/skills/lobehub-skills-openclaw-skills-harness.md) | [リンク](https://lobehub.com/nl/skills/openclaw-skills-harness) | 2026-12-18 |
 | [Readme](non-repo/skills/git-pstack-readme-md-187.md) | [リンク](https://git.tla.so/erickim/plugins/raw/commit/b64f02a456924867d0d293cdb2f94eaecd25b50a/pstack/README.md) | 2026-12-17 |
