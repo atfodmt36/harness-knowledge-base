@@ -3,8 +3,8 @@
 AI駆動開発における「ハーネス」関連の公開情報を、1情報1ファイルで整理した知識ベースです。
 ハーネス／ハーネスエンジニアリング／仕様駆動開発／テスト駆動開発／ループエンジニアリング／自己改善ループ／ガードレール／コードレビュー／CI・CD／GitHub Actions／AI Slop／認知負荷／Hooks／日本語の可読性などを対象に、継続収集中です。
 
-- 収録数: **212件**（リポジトリ 98件 / 別枠 114件）
-- 最終更新: 2026-12-20
+- 収録数: **218件**（リポジトリ 100件 / 別枠 118件）
+- 最終更新: 2026-12-21
 - 形式: 1エントリ = 1 Markdownファイル（frontmatter にタイトル・URL・カテゴリ・タグ・追加日）
 - 要約は原文の転載ではなく独自に作成したものです。各エントリから元情報へリンクしています。
 
@@ -12,9 +12,9 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 | カテゴリ | 件数 |
 | --- | ---: |
-| 概念・基礎 | 60 |
-| 実践・構築 | 35 |
-| スキル・プレイブック | 38 |
+| 概念・基礎 | 62 |
+| 実践・構築 | 36 |
+| スキル・プレイブック | 41 |
 | 検証・ガードレール | 43 |
 | ループ・自律実行 | 18 |
 | ツール・製品 | 18 |
@@ -57,10 +57,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [github/spec-kit — GitHub公式の仕様駆動開発（SDD）ツールキット](repositories/practice/github-spec-kit.md) | [リンク](https://github.com/github/spec-kit) | 2026-11-25 |
 | [Fission-AI/OpenSpec — 変更フォルダ単位の軽量SDD。「硬直より流動的」](repositories/practice/fission-ai-openspec.md) | [リンク](https://github.com/Fission-AI/OpenSpec) | 2026-11-25 |
 
-### スキル・プレイブック（23件）
+### スキル・プレイブック（25件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [synthesisengineering/synthesis-skills — 75スキルと4つのライフサイクルhooksを持つマルチハーネス用プラグイン](repositories/skills/synthesisengineering-synthesis-skills.md) | [リンク](https://github.com/synthesisengineering/synthesis-skills) | 2026-12-21 |
+| [mdsmithaustin/pstack](repositories/skills/mdsmithaustin-pstack.md) | [リンク](https://github.com/mdsmithaustin/pstack) | 2026-12-21 |
 | [heydamir/unslop — AI生成UIのSlopを検出して直すスキル](repositories/skills/heydamir-unslop.md) | [リンク](https://github.com/heydamir/unslop) | 2026-12-20 |
 | [bamboo-nova/meiseki — AIが書いた日本語を「明晰さ」だけに振って削る明晰化スキル](repositories/skills/bamboo-nova-meiseki.md) | [リンク](https://github.com/bamboo-nova/meiseki) | 2026-12-18 |
 | [revfactory/harness — ドメイン記述からエージェントチームとスキルを生成するメタスキル工場](repositories/skills/revfactory-harness.md) | [リンク](https://github.com/revfactory/harness) | 2026-12-16 |
@@ -157,10 +159,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 ## 概念・サービス・実践事例（別枠）
 
-### 概念・基礎（51件）
+### 概念・基礎（53件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [モデルによって最適なデザインハーネスは変わる（motogram / Zenn）](non-repo/concepts/zenn-dev-motogram-articles-model-harness-fit.md) | [リンク](https://zenn.dev/motogram/articles/model-harness-fit) | 2026-12-21 |
+| [ハーネスエンジニアリング入門──「Agent = Model + Harness」で考えるAIエージェント開発の現実解](non-repo/concepts/zenn-dev-aidaruma8-articles-harness-engineering-ai-agent.md) | [リンク](https://zenn.dev/aidaruma8/articles/harness-engineering-ai-agent) | 2026-12-21 |
 | [What Is an Agent Harness? Harness Engineering Explained ｜ AcruxCore](non-repo/concepts/acruxcore-com-blog-agent-harness.md) | [リンク](https://acruxcore.com/blog/agent-harness) | 2026-12-20 |
 | [【概念】ハーネスエンジニアリングとは？Claude Code・Codexの設定5つ｜バイテックBLOG](non-repo/concepts/bytech-blog-harness-engineering.md) | [リンク](https://bytech.jp/blog/harness-engineering/) | 2026-12-19 |
 | [CodexのAGENTS.mdとは？置き場所と書き方のコツ4選・作り方3ステップ｜ロールジャム](non-repo/concepts/roll-jam-blog-codex-agents-md.md) | [リンク](https://roll-jam.co.jp/blog/codex-agents-md/) | 2026-12-19 |
@@ -213,10 +217,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [【別枠・概念】Harness engineering（OpenAI）— 人間がコードを書かない開発で学んだこと](non-repo/concepts/openai-index-harness-engineering.md) | [リンク](https://openai.com/index/harness-engineering/) | 2026-11-25 |
 | [【別枠・概念】長時間実行エージェントのためのハーネス設計（Anthropic）](non-repo/concepts/www-engineering-effective-harnesses-for-long-running-agents.md) | [リンク](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) | 2026-11-25 |
 
-### 実践・構築（24件）
+### 実践・構築（25件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [AI駆動開発ハーネス「Crucible」の実用事例 ― ゲーム開発726タスクの実測](non-repo/practice/qiita-com-yoshimitsu-k-i-a-items-609f3eb0cf3d7490f8ee.md) | [リンク](https://qiita.com/yoshimitsu-k-i-a/items/609f3eb0cf3d7490f8ee) | 2026-12-21 |
 | [【別枠・概念】AI駆動開発の効果はワークフローで決まる — CI/CDを「実行できる言語化」として育てる（Qiita / NTTドコモソリューションズ）](non-repo/practice/qiita-items-a51abbb477978cd1eada.md) | [リンク](https://qiita.com/dsol_524kota/items/a51abbb477978cd1eada) | 2026-12-14 |
 | [How to Use Codex CLI ｜ AGENTS.md & config.toml Setup ｜ daglo](non-repo/practice/daglo-blog-codex-cli-setup-agents-md-guide-daglo.md) | [リンク](https://daglo.ai/d/en/blog/codex-cli-setup-agents-md-guide-daglo) | 2026-12-14 |
 | [Beyond the Prompt: Codex CLI Mastery](non-repo/practice/codex-29-codex-cli-mastery-beyond-the-prompt.md) | [リンク](https://codex.danielvaughan.com/2026/05/29/codex-cli-mastery-beyond-the-prompt/) | 2026-12-14 |
@@ -242,10 +247,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [【別枠・実践事例】スクラムからAI-DLCへ — AI駆動で開発プロセス自体を作り替えた実践（Zenn）](non-repo/practice/zenn-articles-1481cd7cbb87f7.md) | [リンク](https://zenn.dev/yydevelop/articles/1481cd7cbb87f7) | 2026-11-25 |
 | [【実践事例・公開リポジトリなし】自分の代わりに動くAgentへ。Claude CodeとCodexで作る自律改善ハーネス](non-repo/practice/zenn-articles-9562962cc181a1.md) | [リンク](https://zenn.dev/nttdata_tech/articles/9562962cc181a1) | 2026-11-25 |
 
-### スキル・プレイブック（15件）
+### スキル・プレイブック（16件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [awesome-projects/poteto-mode - vilor](non-repo/skills/code-vilor-com-awesome-projects-poteto-mode-src-branch-pstack-bump-0-11-1.md) | [リンク](https://code.vilor.com/awesome-projects/poteto-mode/src/branch/pstack/bump-0-11-1) | 2026-12-21 |
 | [harness ｜ Skills Marketplace · LobeHub](non-repo/skills/lobehub-com-skills-openclaw-skills-harness.md) | [リンク](https://lobehub.com/skills/openclaw-skills-harness) | 2026-12-20 |
 | [agents-md — free skill — Foxera Group](non-repo/skills/www-foxeragroup-uk-skills-codex-only-skills-agents-md.md) | [リンク](https://www.foxeragroup.uk/skills/codex-only-skills/agents-md/) | 2026-12-20 |
 | [plugins/pstack/README.md at f721e2e75332b198f66655db96d7c6446fc36a0e](non-repo/skills/git-pstack-readme-md-197.md) | [リンク](https://git.tla.so/erickim/plugins/src/commit/f721e2e75332b198f66655db96d7c6446fc36a0e/pstack/README.md) | 2026-12-18 |
