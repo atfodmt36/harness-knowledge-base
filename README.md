@@ -3,8 +3,8 @@
 AI駆動開発における「ハーネス」関連の公開情報を、1情報1ファイルで整理した知識ベースです。
 ハーネス／ハーネスエンジニアリング／仕様駆動開発／テスト駆動開発／ループエンジニアリング／自己改善ループ／ガードレール／コードレビュー／CI・CD／GitHub Actions／AI Slop／認知負荷／Hooks／日本語の可読性などを対象に、継続収集中です。
 
-- 収録数: **218件**（リポジトリ 100件 / 別枠 118件）
-- 最終更新: 2026-12-21
+- 収録数: **223件**（リポジトリ 102件 / 別枠 121件）
+- 最終更新: 2026-12-22
 - 形式: 1エントリ = 1 Markdownファイル（frontmatter にタイトル・URL・カテゴリ・タグ・追加日）
 - 要約は原文の転載ではなく独自に作成したものです。各エントリから元情報へリンクしています。
 
@@ -12,10 +12,10 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 | カテゴリ | 件数 |
 | --- | ---: |
-| 概念・基礎 | 62 |
-| 実践・構築 | 36 |
-| スキル・プレイブック | 41 |
-| 検証・ガードレール | 43 |
+| 概念・基礎 | 63 |
+| 実践・構築 | 37 |
+| スキル・プレイブック | 43 |
+| 検証・ガードレール | 44 |
 | ループ・自律実行 | 18 |
 | ツール・製品 | 18 |
 
@@ -41,10 +41,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [hesreallyhim/awesome-claude-code — Claude Code 資源の手選カタログ](repositories/concepts/hesreallyhim-awesome-claude-code.md) | [リンク](https://github.com/hesreallyhim/awesome-claude-code) | 2026-11-25 |
 | [ComposioHQ/awesome-claude-skills — スキル1,000超の実用カタログ＋実物同梱](repositories/concepts/composiohq-awesome-claude-skills.md) | [リンク](https://github.com/ComposioHQ/awesome-claude-skills) | 2026-11-25 |
 
-### 実践・構築（11件）
+### 実践・構築（12件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [open-kitty/spec-kitty — 仕様駆動開発をワークパッケージとworktree分離で回すCLI](repositories/practice/open-kitty-spec-kitty.md) | [リンク](https://github.com/open-kitty/spec-kitty) | 2026-12-22 |
 | [nnguyenquangg/harness-engineering-kit — OpenSpec土台の仕様先行・3レビュアー・証拠付きドラフトPRキット](repositories/practice/nnguyenquangg-harness-engineering-kit.md) | [リンク](https://github.com/nnguyenquangg/harness-engineering-kit) | 2026-12-17 |
 | [buildermethods/agent-os — コードベース規約を抽出・注入して仕様駆動開発の質を上げる仕組み](repositories/practice/buildermethods-agent-os.md) | [リンク](https://github.com/buildermethods/agent-os) | 2026-12-17 |
 | [Gentleman-Programming/gentle-ai — 既存エージェントに記憶・ワークフロー・証拠を持たせる決定論的環境](repositories/practice/gentleman-programming-gentle-ai.md) | [リンク](https://github.com/Gentleman-Programming/gentle-ai) | 2026-12-17 |
@@ -87,10 +88,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [affaan-m/ECC（旧 everything-claude-code）— エージェントハーネスのOSを自称する最大級ライブラリ](repositories/skills/affaan-m-everything-claude-code.md) | [リンク](https://github.com/affaan-m/everything-claude-code) | 2026-11-25 |
 | [Superpowers（obra）— スキルで組み立てるエージェント開発方法論](repositories/skills/obra-superpowers.md) | [リンク](https://github.com/obra/superpowers) | 2026-11-25 |
 
-### 検証・ガードレール（26件）
+### 検証・ガードレール（27件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [karlkfi/claude-bouncer — コマンド引数を読む5つのPreToolUseガード](repositories/guardrails/karlkfi-claude-bouncer.md) | [リンク](https://github.com/karlkfi/claude-bouncer) | 2026-12-22 |
 | [pawelkiszczak/ai-skills — ハーネスの過剰な制約を監査するunhobble-harnessスキル集](repositories/guardrails/pawelkiszczak-ai-skills.md) | [リンク](https://github.com/pawelkiszczak/ai-skills) | 2026-12-20 |
 | [backnotprop/plannotator — 計画と差分への注釈をエージェントへ返すレビュー面](repositories/guardrails/backnotprop-plannotator.md) | [リンク](https://github.com/backnotprop/plannotator) | 2026-12-20 |
 | [WellDunDun/reins — トレースから学ぶ証拠駆動ハーネス検査CLI](repositories/guardrails/welldundun-reins.md) | [リンク](https://github.com/WellDunDun/reins) | 2026-12-19 |
@@ -159,10 +161,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 ## 概念・サービス・実践事例（別枠）
 
-### 概念・基礎（53件）
+### 概念・基礎（54件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [Agent Harness Engineering: The Emerging Discipline of Building Runtime Scaffolding Around LLM Agents](non-repo/concepts/github-balakreshnan-samples2026-agent-harness-engineering-report.md) | [リンク](https://github.com/balakreshnan/samples2026/blob/HEAD/ProServIndustry/agent-harness-engineering-report.md) | 2026-12-22 |
 | [モデルによって最適なデザインハーネスは変わる（motogram / Zenn）](non-repo/concepts/zenn-dev-motogram-articles-model-harness-fit.md) | [リンク](https://zenn.dev/motogram/articles/model-harness-fit) | 2026-12-21 |
 | [ハーネスエンジニアリング入門──「Agent = Model + Harness」で考えるAIエージェント開発の現実解](non-repo/concepts/zenn-dev-aidaruma8-articles-harness-engineering-ai-agent.md) | [リンク](https://zenn.dev/aidaruma8/articles/harness-engineering-ai-agent) | 2026-12-21 |
 | [What Is an Agent Harness? Harness Engineering Explained ｜ AcruxCore](non-repo/concepts/acruxcore-com-blog-agent-harness.md) | [リンク](https://acruxcore.com/blog/agent-harness) | 2026-12-20 |
@@ -247,10 +250,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [【別枠・実践事例】スクラムからAI-DLCへ — AI駆動で開発プロセス自体を作り替えた実践（Zenn）](non-repo/practice/zenn-articles-1481cd7cbb87f7.md) | [リンク](https://zenn.dev/yydevelop/articles/1481cd7cbb87f7) | 2026-11-25 |
 | [【実践事例・公開リポジトリなし】自分の代わりに動くAgentへ。Claude CodeとCodexで作る自律改善ハーネス](non-repo/practice/zenn-articles-9562962cc181a1.md) | [リンク](https://zenn.dev/nttdata_tech/articles/9562962cc181a1) | 2026-11-25 |
 
-### スキル・プレイブック（16件）
+### スキル・プレイブック（18件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [pstack/pstack at main · yxhta/pstack](non-repo/skills/github-blesdmm-kdns-fr-yxhta-pstack-tree-main-pstack.md) | [リンク](https://github.blesdmm.kdns.fr/yxhta/pstack/tree/main/pstack) | 2026-12-22 |
+| [Can SKILL.md Give Your Coding Agent a Senior Engineer’s Mindset? I Put pstack to the Test](non-repo/skills/builder-aws-can-skillmd-give-your-coding-agent-a-senior-engineers-mindset.md) | [リンク](https://builder.aws.com/content/3Nmb7j3CnTBfxMuyyrewuQFlO68/can-skillmd-give-your-coding-agent-a-senior-engineers-mindset-i-put-pstack-to-the-test) | 2026-12-22 |
 | [awesome-projects/poteto-mode - vilor](non-repo/skills/code-vilor-com-awesome-projects-poteto-mode-src-branch-pstack-bump-0-11-1.md) | [リンク](https://code.vilor.com/awesome-projects/poteto-mode/src/branch/pstack/bump-0-11-1) | 2026-12-21 |
 | [harness ｜ Skills Marketplace · LobeHub](non-repo/skills/lobehub-com-skills-openclaw-skills-harness.md) | [リンク](https://lobehub.com/skills/openclaw-skills-harness) | 2026-12-20 |
 | [agents-md — free skill — Foxera Group](non-repo/skills/www-foxeragroup-uk-skills-codex-only-skills-agents-md.md) | [リンク](https://www.foxeragroup.uk/skills/codex-only-skills/agents-md/) | 2026-12-20 |
