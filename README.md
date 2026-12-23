@@ -3,8 +3,8 @@
 AI駆動開発における「ハーネス」関連の公開情報を、1情報1ファイルで整理した知識ベースです。
 ハーネス／ハーネスエンジニアリング／仕様駆動開発／テスト駆動開発／ループエンジニアリング／自己改善ループ／ガードレール／コードレビュー／CI・CD／GitHub Actions／AI Slop／認知負荷／Hooks／日本語の可読性などを対象に、継続収集中です。
 
-- 収録数: **223件**（リポジトリ 102件 / 別枠 121件）
-- 最終更新: 2026-12-22
+- 収録数: **230件**（リポジトリ 106件 / 別枠 124件）
+- 最終更新: 2026-12-23
 - 形式: 1エントリ = 1 Markdownファイル（frontmatter にタイトル・URL・カテゴリ・タグ・追加日）
 - 要約は原文の転載ではなく独自に作成したものです。各エントリから元情報へリンクしています。
 
@@ -12,12 +12,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 | カテゴリ | 件数 |
 | --- | ---: |
-| 概念・基礎 | 63 |
-| 実践・構築 | 37 |
+| 概念・基礎 | 65 |
+| 実践・構築 | 39 |
 | スキル・プレイブック | 43 |
-| 検証・ガードレール | 44 |
-| ループ・自律実行 | 18 |
-| ツール・製品 | 18 |
+| 検証・ガードレール | 45 |
+| ループ・自律実行 | 19 |
+| ツール・製品 | 19 |
 
 ## 構成
 
@@ -41,10 +41,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [hesreallyhim/awesome-claude-code — Claude Code 資源の手選カタログ](repositories/concepts/hesreallyhim-awesome-claude-code.md) | [リンク](https://github.com/hesreallyhim/awesome-claude-code) | 2026-11-25 |
 | [ComposioHQ/awesome-claude-skills — スキル1,000超の実用カタログ＋実物同梱](repositories/concepts/composiohq-awesome-claude-skills.md) | [リンク](https://github.com/ComposioHQ/awesome-claude-skills) | 2026-11-25 |
 
-### 実践・構築（12件）
+### 実践・構築（14件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [sdi2200262/agentic-project-management — Spec/Planを正本にPlanner・Manager・Workerが分担するAPM](repositories/practice/sdi2200262-agentic-project-management.md) | [リンク](https://github.com/sdi2200262/agentic-project-management) | 2026-12-23 |
+| [adobe/ai-repo-harness-guide — Adobe公式のリポジトリハーネス実践ガイドと構築・点検スキル](repositories/practice/adobe-ai-repo-harness-guide.md) | [リンク](https://github.com/adobe/ai-repo-harness-guide) | 2026-12-23 |
 | [open-kitty/spec-kitty — 仕様駆動開発をワークパッケージとworktree分離で回すCLI](repositories/practice/open-kitty-spec-kitty.md) | [リンク](https://github.com/open-kitty/spec-kitty) | 2026-12-22 |
 | [nnguyenquangg/harness-engineering-kit — OpenSpec土台の仕様先行・3レビュアー・証拠付きドラフトPRキット](repositories/practice/nnguyenquangg-harness-engineering-kit.md) | [リンク](https://github.com/nnguyenquangg/harness-engineering-kit) | 2026-12-17 |
 | [buildermethods/agent-os — コードベース規約を抽出・注入して仕様駆動開発の質を上げる仕組み](repositories/practice/buildermethods-agent-os.md) | [リンク](https://github.com/buildermethods/agent-os) | 2026-12-17 |
@@ -88,10 +90,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [affaan-m/ECC（旧 everything-claude-code）— エージェントハーネスのOSを自称する最大級ライブラリ](repositories/skills/affaan-m-everything-claude-code.md) | [リンク](https://github.com/affaan-m/everything-claude-code) | 2026-11-25 |
 | [Superpowers（obra）— スキルで組み立てるエージェント開発方法論](repositories/skills/obra-superpowers.md) | [リンク](https://github.com/obra/superpowers) | 2026-11-25 |
 
-### 検証・ガードレール（27件）
+### 検証・ガードレール（28件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [chen9965/shift — 競合パッチを並列生成し独立テストで判定するArena型ハーネス](repositories/guardrails/chen9965-shift.md) | [リンク](https://github.com/chen9965/shift) | 2026-12-23 |
 | [karlkfi/claude-bouncer — コマンド引数を読む5つのPreToolUseガード](repositories/guardrails/karlkfi-claude-bouncer.md) | [リンク](https://github.com/karlkfi/claude-bouncer) | 2026-12-22 |
 | [pawelkiszczak/ai-skills — ハーネスの過剰な制約を監査するunhobble-harnessスキル集](repositories/guardrails/pawelkiszczak-ai-skills.md) | [リンク](https://github.com/pawelkiszczak/ai-skills) | 2026-12-20 |
 | [backnotprop/plannotator — 計画と差分への注釈をエージェントへ返すレビュー面](repositories/guardrails/backnotprop-plannotator.md) | [リンク](https://github.com/backnotprop/plannotator) | 2026-12-20 |
@@ -138,10 +141,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [Yeachan-Heo/oh-my-claudecode — チーム前提のマルチエージェント編成レイヤー](repositories/loops/yeachan-heo-oh-my-claudecode.md) | [リンク](https://github.com/Yeachan-Heo/oh-my-claudecode) | 2026-11-25 |
 | [open-gsd/gsd-core — コンテキスト劣化に抗うフェーズループ型SDD（旧 GSD）](repositories/loops/open-gsd-gsd-core.md) | [リンク](https://github.com/open-gsd/gsd-core) | 2026-11-25 |
 
-### ツール・製品（16件）
+### ツール・製品（17件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [kaanozhan/Frame — 仕様駆動とChiefエージェントを備えたADE（エージェント開発環境）](repositories/tools/kaanozhan-frame.md) | [リンク](https://github.com/kaanozhan/Frame) | 2026-12-23 |
 | [Graphify-Labs/graphify — コードベースを知識グラフ化するエージェント向けスキル](repositories/tools/graphify-labs-graphify.md) | [リンク](https://github.com/Graphify-Labs/graphify) | 2026-12-20 |
 | [SakanaAI/SakanaCode — ハーネス自体をオープンにしたSakana AI公式コーディングエージェント](repositories/tools/sakanaai-sakanacode.md) | [リンク](https://github.com/SakanaAI/SakanaCode) | 2026-12-18 |
 | [withastro/flue — Astroチーム製、プログラム可能なTypeScriptエージェントハーネス基盤](repositories/tools/withastro-flue.md) | [リンク](https://github.com/withastro/flue) | 2026-12-15 |
@@ -161,10 +165,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 ## 概念・サービス・実践事例（別枠）
 
-### 概念・基礎（54件）
+### 概念・基礎（56件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [仕様駆動型AIエンジニアリング（Spec-Driven AI Engineering）：要件定義からテスト、本番運用までAIエージェントと共に信頼性の高いソフトウェアを構築する](non-repo/concepts/note-com-lolo-kiko-n-n92d7f98d13a8.md) | [リンク](https://note.com/lolo_kiko/n/n92d7f98d13a8) | 2026-12-23 |
+| [ハーネスエンジニアリングとは何か：プロンプト→コンテキスト→ハーネスへ至るAIエージェント設計の変遷](non-repo/concepts/zenn-dev-yoshihiko555-articles-2984440c37ad9d.md) | [リンク](https://zenn.dev/yoshihiko555/articles/2984440c37ad9d) | 2026-12-23 |
 | [Agent Harness Engineering: The Emerging Discipline of Building Runtime Scaffolding Around LLM Agents](non-repo/concepts/github-balakreshnan-samples2026-agent-harness-engineering-report.md) | [リンク](https://github.com/balakreshnan/samples2026/blob/HEAD/ProServIndustry/agent-harness-engineering-report.md) | 2026-12-22 |
 | [モデルによって最適なデザインハーネスは変わる（motogram / Zenn）](non-repo/concepts/zenn-dev-motogram-articles-model-harness-fit.md) | [リンク](https://zenn.dev/motogram/articles/model-harness-fit) | 2026-12-21 |
 | [ハーネスエンジニアリング入門──「Agent = Model + Harness」で考えるAIエージェント開発の現実解](non-repo/concepts/zenn-dev-aidaruma8-articles-harness-engineering-ai-agent.md) | [リンク](https://zenn.dev/aidaruma8/articles/harness-engineering-ai-agent) | 2026-12-21 |
@@ -295,10 +301,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [【別枠・概念】GitClear調査「Coding on Copilot」— AI普及でコード品質に下向き圧力（AI Slopの実証データ）](non-repo/guardrails/www-coding-on-copilot-data-shows-ais-downward-pressure-on-code-quality.md) | [リンク](https://www.gitclear.com/coding_on_copilot_data_shows_ais_downward_pressure_on_code_quality) | 2026-11-25 |
 | [【別枠・実践】AI生成コードのレビュー設計 — 何を人間が見るべきか（FIXIT）](non-repo/guardrails/fixit-insights-ai-code-review-design.md) | [リンク](https://fixit.co.jp/insights/ai-code-review-design/) | 2026-11-25 |
 
-### ループ・自律実行（5件）
+### ループ・自律実行（6件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [ループエンジニアリング入門:自分をループの外に出す](non-repo/loops/zenn-dev-aiandao-articles-loop-engineering-20260629.md) | [リンク](https://zenn.dev/aiandao/articles/loop-engineering-20260629) | 2026-12-23 |
 | [【実践事例・公開リポジトリなし】開発ハーネスに「ループエンジニアリング」を実装してAIコーディングの不具合を0件にした（Qiita / hisaju）](non-repo/loops/qiita-items-074d22fee2635d28eb46.md) | [リンク](https://qiita.com/hisaju/items/074d22fee2635d28eb46) | 2026-12-08 |
 | [AIに「停止条件ファイル」を1枚渡したら、ゲームを39周“自走改善”した話【実録#27・ループ設計】｜楽したいAI自動化エンジニア](non-repo/loops/note-n-nab51bfc3a22a.md) | [リンク](https://note.com/lazy_engineer/n/nab51bfc3a22a) | 2026-12-05 |
 | [【別枠・実践事例】判断軸を育てるループエンジニアリング — Codexとの開発で、経験を次の判断につなぐ（Zenn / sboai_tech）](non-repo/loops/zenn-articles-9f2017d8920599.md) | [リンク](https://zenn.dev/sboai_tech/articles/9f2017d8920599) | 2026-12-02 |
