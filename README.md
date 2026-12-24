@@ -3,8 +3,8 @@
 AI駆動開発における「ハーネス」関連の公開情報を、1情報1ファイルで整理した知識ベースです。
 ハーネス／ハーネスエンジニアリング／仕様駆動開発／テスト駆動開発／ループエンジニアリング／自己改善ループ／ガードレール／コードレビュー／CI・CD／GitHub Actions／AI Slop／認知負荷／Hooks／日本語の可読性などを対象に、継続収集中です。
 
-- 収録数: **230件**（リポジトリ 106件 / 別枠 124件）
-- 最終更新: 2026-12-23
+- 収録数: **236件**（リポジトリ 107件 / 別枠 129件）
+- 最終更新: 2026-12-24
 - 形式: 1エントリ = 1 Markdownファイル（frontmatter にタイトル・URL・カテゴリ・タグ・追加日）
 - 要約は原文の転載ではなく独自に作成したものです。各エントリから元情報へリンクしています。
 
@@ -13,9 +13,9 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | カテゴリ | 件数 |
 | --- | ---: |
 | 概念・基礎 | 65 |
-| 実践・構築 | 39 |
-| スキル・プレイブック | 43 |
-| 検証・ガードレール | 45 |
+| 実践・構築 | 41 |
+| スキル・プレイブック | 46 |
+| 検証・ガードレール | 46 |
 | ループ・自律実行 | 19 |
 | ツール・製品 | 19 |
 
@@ -60,10 +60,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [github/spec-kit — GitHub公式の仕様駆動開発（SDD）ツールキット](repositories/practice/github-spec-kit.md) | [リンク](https://github.com/github/spec-kit) | 2026-11-25 |
 | [Fission-AI/OpenSpec — 変更フォルダ単位の軽量SDD。「硬直より流動的」](repositories/practice/fission-ai-openspec.md) | [リンク](https://github.com/Fission-AI/OpenSpec) | 2026-11-25 |
 
-### スキル・プレイブック（25件）
+### スキル・プレイブック（26件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [DrHazemAli/well-architected — 143スキルと決定論的チェック・ガードレールを備えたアーキテクチャ枠組み](repositories/skills/drhazemali-well-architected.md) | [リンク](https://github.com/DrHazemAli/well-architected) | 2026-12-24 |
 | [synthesisengineering/synthesis-skills — 75スキルと4つのライフサイクルhooksを持つマルチハーネス用プラグイン](repositories/skills/synthesisengineering-synthesis-skills.md) | [リンク](https://github.com/synthesisengineering/synthesis-skills) | 2026-12-21 |
 | [mdsmithaustin/pstack](repositories/skills/mdsmithaustin-pstack.md) | [リンク](https://github.com/mdsmithaustin/pstack) | 2026-12-21 |
 | [heydamir/unslop — AI生成UIのSlopを検出して直すスキル](repositories/skills/heydamir-unslop.md) | [リンク](https://github.com/heydamir/unslop) | 2026-12-20 |
@@ -226,10 +227,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [【別枠・概念】Harness engineering（OpenAI）— 人間がコードを書かない開発で学んだこと](non-repo/concepts/openai-index-harness-engineering.md) | [リンク](https://openai.com/index/harness-engineering/) | 2026-11-25 |
 | [【別枠・概念】長時間実行エージェントのためのハーネス設計（Anthropic）](non-repo/concepts/www-engineering-effective-harnesses-for-long-running-agents.md) | [リンク](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) | 2026-11-25 |
 
-### 実践・構築（25件）
+### 実践・構築（27件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [【実践事例・公開リポジトリなし】Claudeのハーネスの作り方 — 止まる条件を先に決める自作ハーネス（Umezawa LLC）](non-repo/practice/umezawa-pro-articles-claude-code-autopilot-harness.md) | [リンク](https://umezawa.pro/articles/claude-code-autopilot-harness/) | 2026-12-24 |
+| [仕様駆動開発でAIエージェントを構築する——実践的な始め方 ｜ AI Tech Notes](non-repo/practice/aitechnotes-com-spec-driven-development-ai-agent.md) | [リンク](https://www.aitechnotes.com/spec-driven-development-ai-agent.html) | 2026-12-24 |
 | [AI駆動開発ハーネス「Crucible」の実用事例 ― ゲーム開発726タスクの実測](non-repo/practice/qiita-com-yoshimitsu-k-i-a-items-609f3eb0cf3d7490f8ee.md) | [リンク](https://qiita.com/yoshimitsu-k-i-a/items/609f3eb0cf3d7490f8ee) | 2026-12-21 |
 | [【別枠・概念】AI駆動開発の効果はワークフローで決まる — CI/CDを「実行できる言語化」として育てる（Qiita / NTTドコモソリューションズ）](non-repo/practice/qiita-items-a51abbb477978cd1eada.md) | [リンク](https://qiita.com/dsol_524kota/items/a51abbb477978cd1eada) | 2026-12-14 |
 | [How to Use Codex CLI ｜ AGENTS.md & config.toml Setup ｜ daglo](non-repo/practice/daglo-blog-codex-cli-setup-agents-md-guide-daglo.md) | [リンク](https://daglo.ai/d/en/blog/codex-cli-setup-agents-md-guide-daglo) | 2026-12-14 |
@@ -256,10 +259,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [【別枠・実践事例】スクラムからAI-DLCへ — AI駆動で開発プロセス自体を作り替えた実践（Zenn）](non-repo/practice/zenn-articles-1481cd7cbb87f7.md) | [リンク](https://zenn.dev/yydevelop/articles/1481cd7cbb87f7) | 2026-11-25 |
 | [【実践事例・公開リポジトリなし】自分の代わりに動くAgentへ。Claude CodeとCodexで作る自律改善ハーネス](non-repo/practice/zenn-articles-9562962cc181a1.md) | [リンク](https://zenn.dev/nttdata_tech/articles/9562962cc181a1) | 2026-11-25 |
 
-### スキル・プレイブック（18件）
+### スキル・プレイブック（20件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [On pstack: inside Lauren Tan’s agentic engineering package](non-repo/skills/thetokendepartment-com-guides-on-pstack.md) | [リンク](https://thetokendepartment.com/guides/on-pstack/) | 2026-12-24 |
+| [pstack](non-repo/skills/git-tla-so-erickim-plugins-pstack-readme.md) | [リンク](https://git.tla.so/erickim/plugins/raw/commit/881e794248cd8d3855807abd7e48f2083809d175/pstack/README.md) | 2026-12-24 |
 | [pstack/pstack at main · yxhta/pstack](non-repo/skills/github-blesdmm-kdns-fr-yxhta-pstack-tree-main-pstack.md) | [リンク](https://github.blesdmm.kdns.fr/yxhta/pstack/tree/main/pstack) | 2026-12-22 |
 | [Can SKILL.md Give Your Coding Agent a Senior Engineer’s Mindset? I Put pstack to the Test](non-repo/skills/builder-aws-can-skillmd-give-your-coding-agent-a-senior-engineers-mindset.md) | [リンク](https://builder.aws.com/content/3Nmb7j3CnTBfxMuyyrewuQFlO68/can-skillmd-give-your-coding-agent-a-senior-engineers-mindset-i-put-pstack-to-the-test) | 2026-12-22 |
 | [awesome-projects/poteto-mode - vilor](non-repo/skills/code-vilor-com-awesome-projects-poteto-mode-src-branch-pstack-bump-0-11-1.md) | [リンク](https://code.vilor.com/awesome-projects/poteto-mode/src/branch/pstack/bump-0-11-1) | 2026-12-21 |
@@ -279,10 +284,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [pstack · Build Daily](non-repo/skills/builddaily-resources-pstack.md) | [リンク](https://builddaily.io/resources/pstack/) | 2026-12-01 |
 | [Codexで使っているAGENTS.mdと6つのスキル](non-repo/skills/zenn-articles-codex-agents-and-skills.md) | [リンク](https://zenn.dev/tamitami/articles/codex-agents-and-skills) | 2026-11-27 |
 
-### 検証・ガードレール（17件）
+### 検証・ガードレール（18件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [【概念】AIが書くコードを「スロップ」にしない — 決定論的な制約と検証をコードベースに組み込む（hdknr blog）](non-repo/guardrails/hdknr-github-io-blogs-posts-2026-12-agent-code-slop-deterministic-checks.md) | [リンク](https://hdknr.github.io/blogs/posts/2026/12/agent-code-slop-deterministic-checks/) | 2026-12-24 |
 | [【別枠・実践事例】Agent workflows in CI: safe automation, fork security, and cost guards（Flavio Copes）](non-repo/guardrails/flaviocopes-agent-workflows-in-ci.md) | [リンク](https://flaviocopes.com/agent-workflows-in-ci/) | 2026-12-17 |
 | [【別枠・概念】「すべてのコードはゴミである」から月1.1万PRへ — AI Slopを決定論的制約で防ぐ信頼性構築論（Zenn / dragon1208）](non-repo/guardrails/zenn-articles-ca4126bf9083c7.md) | [リンク](https://zenn.dev/dragon1208/articles/ca4126bf9083c7) | 2026-12-13 |
 | [AIエージントにテストファーストで開発を任せるためのAPIテスト基盤｜柴田 芳樹](non-repo/guardrails/note-n-n6b050f404c19.md) | [リンク](https://note.com/yoshiki_shibata/n/n6b050f404c19) | 2026-12-09 |
