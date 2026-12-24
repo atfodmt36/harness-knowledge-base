@@ -3,7 +3,7 @@
 AI駆動開発における「ハーネス」関連の公開情報を、1情報1ファイルで整理した知識ベースです。
 ハーネス／ハーネスエンジニアリング／仕様駆動開発／テスト駆動開発／ループエンジニアリング／自己改善ループ／ガードレール／コードレビュー／CI・CD／GitHub Actions／AI Slop／認知負荷／Hooks／日本語の可読性などを対象に、継続収集中です。
 
-- 収録数: **236件**（リポジトリ 107件 / 別枠 129件）
+- 収録数: **237件**（リポジトリ 108件 / 別枠 129件）
 - 最終更新: 2026-12-24
 - 形式: 1エントリ = 1 Markdownファイル（frontmatter にタイトル・URL・カテゴリ・タグ・追加日）
 - 要約は原文の転載ではなく独自に作成したものです。各エントリから元情報へリンクしています。
@@ -14,7 +14,7 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | --- | ---: |
 | 概念・基礎 | 65 |
 | 実践・構築 | 41 |
-| スキル・プレイブック | 46 |
+| スキル・プレイブック | 47 |
 | 検証・ガードレール | 46 |
 | ループ・自律実行 | 19 |
 | ツール・製品 | 19 |
@@ -60,10 +60,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [github/spec-kit — GitHub公式の仕様駆動開発（SDD）ツールキット](repositories/practice/github-spec-kit.md) | [リンク](https://github.com/github/spec-kit) | 2026-11-25 |
 | [Fission-AI/OpenSpec — 変更フォルダ単位の軽量SDD。「硬直より流動的」](repositories/practice/fission-ai-openspec.md) | [リンク](https://github.com/Fission-AI/OpenSpec) | 2026-11-25 |
 
-### スキル・プレイブック（26件）
+### スキル・プレイブック（27件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [google/elephant-goldfish-model — コードを書く前に仕様を起草し、文脈ゼロのレビュアーに壊させるGoogleのEGMプラグイン](repositories/skills/google-elephant-goldfish-model.md) | [リンク](https://github.com/google/elephant-goldfish-model) | 2026-12-24 |
 | [DrHazemAli/well-architected — 143スキルと決定論的チェック・ガードレールを備えたアーキテクチャ枠組み](repositories/skills/drhazemali-well-architected.md) | [リンク](https://github.com/DrHazemAli/well-architected) | 2026-12-24 |
 | [synthesisengineering/synthesis-skills — 75スキルと4つのライフサイクルhooksを持つマルチハーネス用プラグイン](repositories/skills/synthesisengineering-synthesis-skills.md) | [リンク](https://github.com/synthesisengineering/synthesis-skills) | 2026-12-21 |
 | [mdsmithaustin/pstack](repositories/skills/mdsmithaustin-pstack.md) | [リンク](https://github.com/mdsmithaustin/pstack) | 2026-12-21 |
