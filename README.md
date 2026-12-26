@@ -3,8 +3,8 @@
 AI駆動開発における「ハーネス」関連の公開情報を、1情報1ファイルで整理した知識ベースです。
 ハーネス／ハーネスエンジニアリング／仕様駆動開発／テスト駆動開発／ループエンジニアリング／自己改善ループ／ガードレール／コードレビュー／CI・CD／GitHub Actions／AI Slop／認知負荷／Hooks／日本語の可読性などを対象に、継続収集中です。
 
-- 収録数: **244件**（リポジトリ 112件 / 別枠 132件）
-- 最終更新: 2026-12-25
+- 収録数: **250件**（リポジトリ 115件 / 別枠 135件）
+- 最終更新: 2026-12-26
 - 形式: 1エントリ = 1 Markdownファイル（frontmatter にタイトル・URL・カテゴリ・タグ・追加日）
 - 要約は原文の転載ではなく独自に作成したものです。各エントリから元情報へリンクしています。
 
@@ -12,11 +12,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 | カテゴリ | 件数 |
 | --- | ---: |
-| 概念・基礎 | 67 |
+| 概念・基礎 | 69 |
 | 実践・構築 | 42 |
-| スキル・プレイブック | 48 |
-| 検証・ガードレール | 46 |
-| ループ・自律実行 | 21 |
+| スキル・プレイブック | 50 |
+| 検証・ガードレール | 47 |
+| ループ・自律実行 | 22 |
 | ツール・製品 | 20 |
 
 ## 構成
@@ -27,10 +27,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 ## リポジトリ
 
-### 概念・基礎（11件）
+### 概念・基礎（12件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [strongdm/attractor — ソフトウェアファクトリー用コーディングエージェントの自然言語仕様（NLSpec）](repositories/concepts/strongdm-attractor.md) | [リンク](https://github.com/strongdm/attractor) | 2026-12-26 |
 | [shareAI-lab/learn-claude-code — Claude Code型ハーネスを0から作る17課の教材](repositories/concepts/shareai-lab-learn-claude-code.md) | [リンク](https://github.com/shareAI-lab/learn-claude-code) | 2026-12-25 |
 | [ai-boost/awesome-harness-engineering — ハーネスエンジニアリング専門のAwesomeカタログ](repositories/concepts/ai-boost-awesome-harness-engineering.md) | [リンク](https://github.com/ai-boost/awesome-harness-engineering) | 2026-12-25 |
 | [IsuruMaduranga/harness-engineering-101 — 第一原理からエージェントを組み立てる16章の書籍リポジトリ](repositories/concepts/isurumaduranga-harness-engineering-101.md) | [リンク](https://github.com/IsuruMaduranga/harness-engineering-101) | 2026-12-14 |
@@ -62,10 +63,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [github/spec-kit — GitHub公式の仕様駆動開発（SDD）ツールキット](repositories/practice/github-spec-kit.md) | [リンク](https://github.com/github/spec-kit) | 2026-11-25 |
 | [Fission-AI/OpenSpec — 変更フォルダ単位の軽量SDD。「硬直より流動的」](repositories/practice/fission-ai-openspec.md) | [リンク](https://github.com/Fission-AI/OpenSpec) | 2026-11-25 |
 
-### スキル・プレイブック（27件）
+### スキル・プレイブック（28件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [gemini-cli-extensions/conductor — Antigravity／Claude Code向け仕様駆動開発プラグイン](repositories/skills/gemini-cli-extensions-conductor.md) | [リンク](https://github.com/gemini-cli-extensions/conductor) | 2026-12-26 |
 | [google/elephant-goldfish-model — コードを書く前に仕様を起草し、文脈ゼロのレビュアーに壊させるGoogleのEGMプラグイン](repositories/skills/google-elephant-goldfish-model.md) | [リンク](https://github.com/google/elephant-goldfish-model) | 2026-12-24 |
 | [DrHazemAli/well-architected — 143スキルと決定論的チェック・ガードレールを備えたアーキテクチャ枠組み](repositories/skills/drhazemali-well-architected.md) | [リンク](https://github.com/DrHazemAli/well-architected) | 2026-12-24 |
 | [synthesisengineering/synthesis-skills — 75スキルと4つのライフサイクルhooksを持つマルチハーネス用プラグイン](repositories/skills/synthesisengineering-synthesis-skills.md) | [リンク](https://github.com/synthesisengineering/synthesis-skills) | 2026-12-21 |
@@ -127,10 +129,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [stryker-mutator/stryker-js — mutation testing でテストの質を測る（Stryker）](repositories/guardrails/stryker-mutator-stryker-js.md) | [リンク](https://github.com/stryker-mutator/stryker-js) | 2026-11-25 |
 | [microsoft/playwright — E2Eテスト基盤＋エージェント向け MCP / CLI](repositories/guardrails/microsoft-playwright.md) | [リンク](https://github.com/microsoft/playwright) | 2026-11-25 |
 
-### ループ・自律実行（14件）
+### ループ・自律実行（15件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [open-gsd/gsd-pi — GSDの現行系、計画・実装・検証を回すローカルファーストなコーディングエージェント](repositories/loops/open-gsd-gsd-pi.md) | [リンク](https://github.com/open-gsd/gsd-pi) | 2026-12-26 |
 | [code-yeongyu/oh-my-openagent（OmO）— キーワード一つでエージェント群をグラフ実行するOpenCode系ハーネス](repositories/loops/code-yeongyu-oh-my-openagent.md) | [リンク](https://github.com/code-yeongyu/oh-my-openagent) | 2026-12-25 |
 | [omnigent-ai/omnigent — 複数ハーネスを束ねるオープンソースのメタハーネス](repositories/loops/omnigent-ai-omnigent.md) | [リンク](https://github.com/omnigent-ai/omnigent) | 2026-12-18 |
 | [dsifry/metaswarm — 自己学習する多エージェント編成フレームワーク（TDD強制・品質ゲート付き）](repositories/loops/dsifry-metaswarm.md) | [リンク](https://github.com/dsifry/metaswarm) | 2026-12-17 |
@@ -171,10 +174,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 
 ## 概念・サービス・実践事例（別枠）
 
-### 概念・基礎（56件）
+### 概念・基礎（57件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [Harness Engineeringとは？AIエージェントの実行環境を設計する考え方 ｜ Moji](non-repo/concepts/moji-inc-com-articles-harness-engineering-toha-ai-agent.md) | [リンク](https://www.moji-inc.com/articles/harness-engineering-toha-ai-agent-execution-environment) | 2026-12-26 |
 | [仕様駆動型AIエンジニアリング（Spec-Driven AI Engineering）：要件定義からテスト、本番運用までAIエージェントと共に信頼性の高いソフトウェアを構築する](non-repo/concepts/note-com-lolo-kiko-n-n92d7f98d13a8.md) | [リンク](https://note.com/lolo_kiko/n/n92d7f98d13a8) | 2026-12-23 |
 | [ハーネスエンジニアリングとは何か：プロンプト→コンテキスト→ハーネスへ至るAIエージェント設計の変遷](non-repo/concepts/zenn-dev-yoshihiko555-articles-2984440c37ad9d.md) | [リンク](https://zenn.dev/yoshihiko555/articles/2984440c37ad9d) | 2026-12-23 |
 | [Agent Harness Engineering: The Emerging Discipline of Building Runtime Scaffolding Around LLM Agents](non-repo/concepts/github-balakreshnan-samples2026-agent-harness-engineering-report.md) | [リンク](https://github.com/balakreshnan/samples2026/blob/HEAD/ProServIndustry/agent-harness-engineering-report.md) | 2026-12-22 |
@@ -265,10 +269,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [【別枠・実践事例】スクラムからAI-DLCへ — AI駆動で開発プロセス自体を作り替えた実践（Zenn）](non-repo/practice/zenn-articles-1481cd7cbb87f7.md) | [リンク](https://zenn.dev/yydevelop/articles/1481cd7cbb87f7) | 2026-11-25 |
 | [【実践事例・公開リポジトリなし】自分の代わりに動くAgentへ。Claude CodeとCodexで作る自律改善ハーネス](non-repo/practice/zenn-articles-9562962cc181a1.md) | [リンク](https://zenn.dev/nttdata_tech/articles/9562962cc181a1) | 2026-11-25 |
 
-### スキル・プレイブック（21件）
+### スキル・プレイブック（22件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [ai-mission-manager/agents/pstack/README.md at ef5d3be81777192f01400cbd8dcd7170b3f76813 · pierophp/ai-mission-manager](non-repo/skills/pierophp-ai-mission-manager-agents-pstack-readme.md) | [リンク](https://github.com/pierophp/ai-mission-manager/blob/HEAD/agents/pstack/README.md) | 2026-12-26 |
 | [plugins/pstack at 02c03a9deddad3aef581da053cecf9603b8caba1 - erickim/plugins - Forgejo](non-repo/skills/git-tla-so-erickim-plugins-pstack-02c03a9.md) | [リンク](https://git.tla.so/erickim/plugins/src/commit/02c03a9deddad3aef581da053cecf9603b8caba1/pstack) | 2026-12-25 |
 | [On pstack: inside Lauren Tan’s agentic engineering package](non-repo/skills/thetokendepartment-com-guides-on-pstack.md) | [リンク](https://thetokendepartment.com/guides/on-pstack/) | 2026-12-24 |
 | [pstack](non-repo/skills/git-tla-so-erickim-plugins-pstack-readme.md) | [リンク](https://git.tla.so/erickim/plugins/raw/commit/881e794248cd8d3855807abd7e48f2083809d175/pstack/README.md) | 2026-12-24 |
@@ -291,10 +296,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [pstack · Build Daily](non-repo/skills/builddaily-resources-pstack.md) | [リンク](https://builddaily.io/resources/pstack/) | 2026-12-01 |
 | [Codexで使っているAGENTS.mdと6つのスキル](non-repo/skills/zenn-articles-codex-agents-and-skills.md) | [リンク](https://zenn.dev/tamitami/articles/codex-agents-and-skills) | 2026-11-27 |
 
-### 検証・ガードレール（18件）
+### 検証・ガードレール（19件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [OpenAI Assistants GitHub Actions code review: Production Guide](non-repo/guardrails/aidecodes-in-guides-openai-assistants-github-actions-code-review.md) | [リンク](https://aidecodes.in/guides/openai-assistants-github-actions-code-review/) | 2026-12-26 |
 | [【概念】AIが書くコードを「スロップ」にしない — 決定論的な制約と検証をコードベースに組み込む（hdknr blog）](non-repo/guardrails/hdknr-github-io-blogs-posts-2026-12-agent-code-slop-deterministic-checks.md) | [リンク](https://hdknr.github.io/blogs/posts/2026/12/agent-code-slop-deterministic-checks/) | 2026-12-24 |
 | [【別枠・実践事例】Agent workflows in CI: safe automation, fork security, and cost guards（Flavio Copes）](non-repo/guardrails/flaviocopes-agent-workflows-in-ci.md) | [リンク](https://flaviocopes.com/agent-workflows-in-ci/) | 2026-12-17 |
 | [【別枠・概念】「すべてのコードはゴミである」から月1.1万PRへ — AI Slopを決定論的制約で防ぐ信頼性構築論（Zenn / dragon1208）](non-repo/guardrails/zenn-articles-ca4126bf9083c7.md) | [リンク](https://zenn.dev/dragon1208/articles/ca4126bf9083c7) | 2026-12-13 |
