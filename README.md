@@ -3,8 +3,8 @@
 AI駆動開発における「ハーネス」関連の公開情報を、1情報1ファイルで整理した知識ベースです。
 ハーネス／ハーネスエンジニアリング／仕様駆動開発／テスト駆動開発／ループエンジニアリング／自己改善ループ／ガードレール／コードレビュー／CI・CD／GitHub Actions／AI Slop／認知負荷／Hooks／日本語の可読性などを対象に、継続収集中です。
 
-- 収録数: **279件**（リポジトリ 131件 / 別枠 148件）
-- 最終更新: 2026-12-30
+- 収録数: **284件**（リポジトリ 136件 / 別枠 148件）
+- 最終更新: 2026-12-31
 - 形式: 1エントリ = 1 Markdownファイル（frontmatter にタイトル・URL・カテゴリ・タグ・追加日）
 - 要約は原文の転載ではなく独自に作成したものです。各エントリから元情報へリンクしています。
 
@@ -13,11 +13,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | カテゴリ | 件数 |
 | --- | ---: |
 | 概念・基礎 | 73 |
-| 実践・構築 | 44 |
-| スキル・プレイブック | 56 |
+| 実践・構築 | 45 |
+| スキル・プレイブック | 58 |
 | 検証・ガードレール | 52 |
 | ループ・自律実行 | 27 |
-| ツール・製品 | 27 |
+| ツール・製品 | 29 |
 
 ## 構成
 
@@ -44,10 +44,11 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [hesreallyhim/awesome-claude-code — Claude Code 資源の手選カタログ](repositories/concepts/hesreallyhim-awesome-claude-code.md) | [リンク](https://github.com/hesreallyhim/awesome-claude-code) | 2026-11-25 |
 | [ComposioHQ/awesome-claude-skills — スキル1,000超の実用カタログ＋実物同梱](repositories/concepts/composiohq-awesome-claude-skills.md) | [リンク](https://github.com/ComposioHQ/awesome-claude-skills) | 2026-11-25 |
 
-### 実践・構築（14件）
+### 実践・構築（15件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [modu-ai/moai-adk — 計画→実装→実検証→独立レビュー→着地を1スキルで回すClaude Code用ADK（MoAI）](repositories/practice/modu-ai-moai-adk.md) | [リンク](https://github.com/modu-ai/moai-adk) | 2026-12-31 |
 | [sdi2200262/agentic-project-management — Spec/Planを正本にPlanner・Manager・Workerが分担するAPM](repositories/practice/sdi2200262-agentic-project-management.md) | [リンク](https://github.com/sdi2200262/agentic-project-management) | 2026-12-23 |
 | [adobe/ai-repo-harness-guide — Adobe公式のリポジトリハーネス実践ガイドと構築・点検スキル](repositories/practice/adobe-ai-repo-harness-guide.md) | [リンク](https://github.com/adobe/ai-repo-harness-guide) | 2026-12-23 |
 | [open-kitty/spec-kitty — 仕様駆動開発をワークパッケージとworktree分離で回すCLI](repositories/practice/open-kitty-spec-kitty.md) | [リンク](https://github.com/open-kitty/spec-kitty) | 2026-12-22 |
@@ -63,10 +64,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [github/spec-kit — GitHub公式の仕様駆動開発（SDD）ツールキット](repositories/practice/github-spec-kit.md) | [リンク](https://github.com/github/spec-kit) | 2026-11-25 |
 | [Fission-AI/OpenSpec — 変更フォルダ単位の軽量SDD。「硬直より流動的」](repositories/practice/fission-ai-openspec.md) | [リンク](https://github.com/Fission-AI/OpenSpec) | 2026-11-25 |
 
-### スキル・プレイブック（34件）
+### スキル・プレイブック（36件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [MengTo/Skills — 実作のランディングページ・ゲーム・映像から抽出した視覚表現SKILL.md集（DesignCode）](repositories/skills/mengto-skills.md) | [リンク](https://github.com/MengTo/Skills) | 2026-12-31 |
+| [Leonxlnx/cinetic — コーディングエージェントにモーションデザインを監督させるスキル（Cinetic Studio）](repositories/skills/leonxlnx-cinetic.md) | [リンク](https://github.com/Leonxlnx/cinetic) | 2026-12-31 |
 | [google-gemini/demolab — Geminiチーム自身のエージェントスキル集（ブラインド評価つき）](repositories/skills/google-gemini-demolab.md) | [リンク](https://github.com/google-gemini/demolab) | 2026-12-30 |
 | [sickn33/agentic-awesome-skills — 4,000超のスキルカタログとエージェント自身による選択を担うAAS Core](repositories/skills/sickn33-agentic-awesome-skills.md) | [リンク](https://github.com/sickn33/agentic-awesome-skills) | 2026-12-30 |
 | [nextlevelbuilder/ui-ux-pro-max-skill — エージェントにデザイン推論ルールを与えるUI/UXスキル](repositories/skills/nextlevelbuilder-ui-ux-pro-max-skill.md) | [リンク](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 2026-12-30 |
@@ -158,10 +161,12 @@ AI駆動開発における「ハーネス」関連の公開情報を、1情報1�
 | [Yeachan-Heo/oh-my-claudecode — チーム前提のマルチエージェント編成レイヤー](repositories/loops/yeachan-heo-oh-my-claudecode.md) | [リンク](https://github.com/Yeachan-Heo/oh-my-claudecode) | 2026-11-25 |
 | [open-gsd/gsd-core — コンテキスト劣化に抗うフェーズループ型SDD（旧 GSD）](repositories/loops/open-gsd-gsd-core.md) | [リンク](https://github.com/open-gsd/gsd-core) | 2026-11-25 |
 
-### ツール・製品（25件）
+### ツール・製品（27件）
 
 | タイトル | 元情報 | 追加日 |
 | --- | --- | --- |
+| [yetone/alma — 複数エージェントの要対応を一望するAIエージェントハーネス兼herdr GUIクライアント](repositories/tools/yetone-alma.md) | [リンク](https://github.com/yetone/alma) | 2026-12-31 |
+| [czlonkowski/n8n-mcp — AIアシスタントにn8nワークフローの構築・検証・テストを操作させるMCPサーバー](repositories/tools/czlonkowski-n8n-mcp.md) | [リンク](https://github.com/czlonkowski/n8n-mcp) | 2026-12-31 |
 | [ccch1mneyyy/dsh-Go — DeepSeek Harness等のエージェントをスマートフォンで動かしPCを遠隔操作するモバイルクライアント](repositories/tools/ccch1mneyyy-dsh-go.md) | [リンク](https://github.com/ccch1mneyyy/dsh-Go) | 2026-12-30 |
 | [wangle201210/ai-review](repositories/tools/wangle201210-ai-review.md) | [リンク](https://github.com/wangle201210/ai-review) | 2026-12-30 |
 | [getpaseo/paseo — 複数コーディングエージェントを並行編成するエージェント開発環境](repositories/tools/getpaseo-paseo.md) | [リンク](https://github.com/getpaseo/paseo) | 2026-12-29 |
